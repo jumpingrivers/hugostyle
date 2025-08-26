@@ -26,19 +26,19 @@ hugo_md(
 
 \item{preserve_yaml}{"TRUE" instead of "FALSE"}
 
-\item{toc, toc_depth, number_sections}{See `?rmarkdown::md_document`}
+\item{toc, toc_depth, number_sections}{See \code{?rmarkdown::md_document}}
 
-\item{fig_width, fig_height, fig_retina, dev, df_print, includes}{See `?rmarkdown::md_document`}
+\item{fig_width, fig_height, fig_retina, dev, df_print, includes}{See \code{?rmarkdown::md_document}}
 
-\item{md_extensions, pandoc_args, ext}{See `?rmarkdown::md_document`}
+\item{md_extensions, pandoc_args, ext}{See \code{?rmarkdown::md_document}}
 }
 \description{
 This format generates a standard markdown file.
 This function is simply rmarkdown::md_document with an extra
-line to insert `{{< url >}}`.
+line to insert \verb{\\\{\\\{< url >\\\}\\\}}.
 }
 \details{
-See `?rmarkdown::md_document` for help on parameters. Note, that
-`preserve_yaml` has been set to `TRUE` we need to keep the yaml in the md
+See \code{?rmarkdown::md_document} for help on parameters. Note, that
+\code{preserve_yaml} has been set to \code{TRUE} we need to keep the yaml in the md
 document for hugo.
 }

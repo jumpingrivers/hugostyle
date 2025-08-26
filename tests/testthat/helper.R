@@ -18,13 +18,15 @@ with_rmd = function(envir = parent.frame()) {
   withr::defer(unlink(rmddir, recursive = TRUE, force = TRUE), envir = envir)
   # write minimal Rmd to file
   target = file.path(rmddir, "test.Rmd")
-  writeLines(c(
-    "---",
-    "output:",
-    "  hugostyle::hugo_md",
-    "---",
-    "",
-    "{{< rstudio-pro-advert >}}"),
+  writeLines(
+    c(
+      "---",
+      "output:",
+      "  hugostyle::hugo_md",
+      "---",
+      "",
+      "{{< rstudio-pro-advert >}}"
+    ),
     target
   )
   target

@@ -6,20 +6,18 @@ partition_yaml_front_matter = function(input_lines) {
   validate_front_matter <- function(delimiters) {
     if (
       length(delimiters) >= 2 &&
-      (delimiters[2] - delimiters[1] > 1) &&
-      grepl("^---\\s*$", input_lines[delimiters[1]])
+        (delimiters[2] - delimiters[1] > 1) &&
+        grepl("^---\\s*$", input_lines[delimiters[1]])
     ) {
       if (delimiters[1] == 1) {
         TRUE
-      }
-      else {
+      } else {
         all(grepl(
           "^\\s*(<!-- rnb-\\w*-(begin|end) -->)?\\s*$",
           input_lines[1:delimiters[1] - 1]
         ))
       }
-    }
-    else {
+    } else {
       FALSE
     }
   }
@@ -38,8 +36,7 @@ partition_yaml_front_matter = function(input_lines) {
       input_body <- c(input_body, input_lines[-(1:delimiters[2])])
     }
     list(front_matter = front_matter, body = input_body)
-  }
-  else {
+  } else {
     list(front_matter = NULL, body = input_lines)
   }
 }
@@ -48,8 +45,7 @@ partition_yaml_front_matter = function(input_lines) {
 read_utf8 = function(file) {
   if (inherits(file, "connection")) {
     con <- file
-  }
-  else {
+  } else {
     con <- base::file(file, encoding = "UTF-8")
     on.exit(close(con), add = TRUE)
   }

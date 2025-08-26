@@ -7,10 +7,10 @@
 set_knitr_hooks(optipng = knitr::hook_optipng, ...)
 }
 \arguments{
-\item{optipng}{Use optipng by default}
+\item{optipng}{Use `optipng`` by default}
 
 \item{...}{Other arguments passed to knit_hooks$set}
 }
 \description{
-Set standard {knitr} hooks
+Set standard \code{knitr} hooks
 }
