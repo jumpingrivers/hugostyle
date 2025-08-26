@@ -1,3 +1,6 @@
+# hugostyle 1.0.4 _2022-08-26_
+  * chore: Spring clean - generate man pages, use air formatting
+
 # hugostyle 1.0.3 _2022-04-22_
   * test: render rmd against both system and rstudio pandoc versions
 

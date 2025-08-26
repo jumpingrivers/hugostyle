@@ -51,5 +51,5 @@ set_knitr_chunk_options(
 \item{...}{Other arguments passed to opts_chunk$set}
 }
 \description{
-Set of standard {knitr} chunk options
+Set of standard \code{knitr} chunk options
 }
